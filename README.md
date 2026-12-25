@@ -1,6 +1,6 @@
 # Tara travel plans
 
-Free trip plans from Tara, an AI travel guide on Instagram ([@bikanerfromabove](https://www.instagram.com/bikanerfromabove/)).
+Free trip plans from Tara, an AI travel guide on Instagram ([@travelwithtara.in](https://www.instagram.com/travelwithtara.in/)).
 
 - [Udaipur long weekend, 23 to 26 January 2027 (PDF)](https://jitusharma077.github.io/tara-travel-plans/udaipur-itinerary.pdf)
 
