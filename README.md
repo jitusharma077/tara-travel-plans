@@ -17,3 +17,6 @@ AI voice: [elevenlabs.io](https://elevenlabs.io). Videos and photos: Pexels, and
 - Magnetic Hill: Vikrantdhiman189381 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 - Dhanushkodi: Earth-Bound Misfit, I ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)) and rajaraman sundaram ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)).
 - Loktak: Sharada Prasad CS, ch_15march ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)).
+- Roopkund: Pavan Lulla ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)).
+- Padmanabhaswamy: Ebin Sam ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)), Shots by Karthik S.P ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), P.K. Niyogi (public domain).
+- Kongthong: Wann Majaw (CC0). Tanot Mata: Lakshmikanta Manna (CC0). Shani Shingnapur: K. Venkataramana (CC0).
